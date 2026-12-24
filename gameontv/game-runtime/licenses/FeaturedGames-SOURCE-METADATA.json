@@ -1,0 +1,27 @@
+{
+  "kuzushi": {
+    "repo": "pixijs/open-games",
+    "branch": "main",
+    "commit": "cf9a69b4cdca926f1794cf582b5451eca6b93fc0",
+    "commitShort": "cf9a69b",
+    "commitDate": "2026-11-26T21:44:33Z",
+    "spdx": "MIT",
+    "savedFiles": [
+      "LICENSE",
+      "kuzushi_LICENSE",
+      "kuzushi_README.md"
+    ]
+  },
+  "last_lantern": {
+    "repo": "kevintngo/last-lantern",
+    "branch": "main",
+    "commit": "7fe42d5e63d72e940849c74775cf25095e7ec420",
+    "commitShort": "7fe42d5",
+    "commitDate": "2026-12-03T22:20:05Z",
+    "spdx": "MIT",
+    "savedFiles": [
+      "LICENSE",
+      "README.md"
+    ]
+  }
+}

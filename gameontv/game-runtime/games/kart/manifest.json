@@ -1,0 +1,17 @@
+{
+  "packageName": "com.backrt.gameontv.kart.plugin",
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "signingCertificateSha256": "f1fdefbecd440a9a197f23e5632b0cb4769878d5adb99c0a2f4c09c1c1dbc0ac",
+  "id": "kart",
+  "entryClass": "com.backrt.gameontv.kart.KartGamePlugin",
+  "baseApiVersion": 1,
+  "minBaseVersionCode": 1,
+  "maxBaseVersionCode": 2147483647,
+  "plugin": {
+    "name": "game_kart.apk",
+    "url": "https://github.com/backrt-dotcom/game_on_tv_releases/releases/download/gameontv-components-v1.0.20/game_kart.apk",
+    "sizeBytes": 23123,
+    "sha256": "6a1945ce82351e7ffd55eb91efb8f5438aeea8dd79705bfe767eac92946b4f51"
+  }
+}
