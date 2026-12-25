@@ -10,7 +10,7 @@
   "abi": "arm64-v8a",
   "plugin": {
     "name": "game_base_arm64_v8a.apk",
-    "url": "https://github.com/backrt-dotcom/game_on_tv_releases/releases/download/gameontv-components-v1.0.20/game_base_arm64_v8a.apk",
+    "url": "https://api.gentv.app/tv/releases/gameontv-runtime-1.0.22-code23-arm64-v8a.apk",
     "sizeBytes": 79274221,
     "sha256": "eacf18486384bd3453cf2bdb0dec58856c11508ee77721de7a2ca9ea4915b4c8"
   }
