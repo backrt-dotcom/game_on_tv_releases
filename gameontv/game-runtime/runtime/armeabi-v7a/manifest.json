@@ -10,7 +10,7 @@
   "abi": "armeabi-v7a",
   "plugin": {
     "name": "game_base_armeabi_v7a.apk",
-    "url": "https://api.gentv.app/tv/releases/gameontv-runtime-1.0.22-code23-armeabi-v7a.apk",
+    "url": "https://github.com/backrt-dotcom/game_on_tv_releases/releases/download/gameontv-components-v1.0.20/game_base_armeabi_v7a.apk",
     "sizeBytes": 75839737,
     "sha256": "8d434c7f5e7e4e382239e75a8e45281700a3bbda8d96471f22f584ac44bca6a1"
   }
