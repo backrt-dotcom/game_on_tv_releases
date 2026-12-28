@@ -1,7 +1,7 @@
 {
   "packageName": "com.backrt.gameontv.runtime",
-  "versionCode": 24,
-  "versionName": "1.0.23",
+  "versionCode": 25,
+  "versionName": "1.0.24",
   "signingCertificateSha256": "f1fdefbecd440a9a197f23e5632b0cb4769878d5adb99c0a2f4c09c1c1dbc0ac",
   "hostPackageName": "com.backrt.gameontv",
   "hostApiVersion": 4,
@@ -10,8 +10,8 @@
   "abi": "arm64-v8a",
   "plugin": {
     "name": "game_base_arm64_v8a.apk",
-    "url": "https://api.gentv.app/tv/releases/gameontv-runtime-1.0.23-code24-arm64-v8a.apk",
-    "sizeBytes": 79328471,
-    "sha256": "d7270ab883c2a049c64be21cec75ade34643739eae158ca9b5b8ff09ed41c2ca"
+    "url": "https://api.gentv.app/tv/releases/gameontv-runtime-1.0.24-code25-arm64-v8a.apk",
+    "sizeBytes": 79328514,
+    "sha256": "00e568300e23bc869068fe75356a2dfd2b3d06820ae87021a069ef8f32b5e866"
   }
 }
