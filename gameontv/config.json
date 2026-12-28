@@ -1,12 +1,12 @@
 {
   "packageName": "com.backrt.gameontv",
-  "versionCode": 21,
-  "versionName": "1.0.20",
+  "versionCode": 22,
+  "versionName": "1.0.21",
   "minSdk": 21,
   "signingCertificateSha256": "f1fdefbecd440a9a197f23e5632b0cb4769878d5adb99c0a2f4c09c1c1dbc0ac",
-  "url": "https://github.com/backrt-dotcom/game_on_tv_releases/releases/download/gameontv-v1.0.20/gameontv-1.0.20.apk",
-  "sha256": "cecf41c1e7970f22bf45af6ef223e8aa0f266213c24de6194615352901d579ce",
-  "sizeBytes": 8069084,
+  "url": "https://github.com/backrt-dotcom/game_on_tv_releases/releases/download/gameontv-v1.0.21/gameontv-1.0.21.apk",
+  "sha256": "bcbfda3e1a864ece2a6c066b89a662b4107a97342e697f0ce0e14181b2d730f4",
+  "sizeBytes": 8088908,
   "forceUpdate": false,
   "minSupportedVersionCode": 0
 }

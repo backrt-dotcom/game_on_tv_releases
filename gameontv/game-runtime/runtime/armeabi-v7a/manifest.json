@@ -1,17 +1,17 @@
 {
   "packageName": "com.backrt.gameontv.runtime",
-  "versionCode": 23,
-  "versionName": "1.0.22",
+  "versionCode": 24,
+  "versionName": "1.0.23",
   "signingCertificateSha256": "f1fdefbecd440a9a197f23e5632b0cb4769878d5adb99c0a2f4c09c1c1dbc0ac",
   "hostPackageName": "com.backrt.gameontv",
   "hostApiVersion": 4,
-  "minHostVersionCode": 19,
+  "minHostVersionCode": 22,
   "maxHostVersionCode": 2147483647,
   "abi": "armeabi-v7a",
   "plugin": {
     "name": "game_base_armeabi_v7a.apk",
-    "url": "https://api.gentv.app/tv/releases/gameontv-runtime-1.0.22-code23-armeabi-v7a.apk",
-    "sizeBytes": 75839737,
-    "sha256": "8d434c7f5e7e4e382239e75a8e45281700a3bbda8d96471f22f584ac44bca6a1"
+    "url": "https://api.gentv.app/tv/releases/gameontv-runtime-1.0.23-code24-armeabi-v7a.apk",
+    "sizeBytes": 75894002,
+    "sha256": "9149d47258d7edddf5610ead53d2f2c8ca4abb60fa0690f4c6b45e7800cda795"
   }
 }
